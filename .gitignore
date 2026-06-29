@@ -1,28 +1,48 @@
-# Prerequisites
-*.d
+# Visual Studio
+.vs/
+*.sln.docstates
+*.user
+*.suo
+*.sln.ide/
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+build/
+Build/
+build-*/
+*.exe
+*.exe.recipe
+*.ilk
+*.obj
+*.pdb
+*.lib
+*.dll
+*.exp
+*.iobj
+*.ipdb
 
 # Compiled Object files
 *.slo
 *.lo
 *.o
-*.obj
 
 # Precompiled Headers
 *.gch
 *.pch
 
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
 # Compiled Dynamic libraries
 *.so
 *.dylib
-*.dll
 *.so.*
-
 
 # Fortran module files
 *.mod
@@ -32,17 +52,13 @@
 *.lai
 *.la
 *.a
-*.lib
+
+# Prerequisites
+*.d
 
 # Executables
-*.exe
 *.out
 *.app
-
-# Build directories
-build/
-Build/
-build-*/
 
 # CMake generated files
 CMakeFiles/
@@ -52,7 +68,7 @@ Makefile
 install_manifest.txt
 compile_commands.json
 
-# Temporary files
+# Temporary / Backup files
 *.tmp
 *.log
 *.bak
@@ -61,9 +77,16 @@ compile_commands.json
 # vcpkg
 vcpkg_installed/
 
-# debug information files
+# Debug information files
 *.dwo
 
 # test output & cache
 Testing/
 .cache/
+
+# VS Code
+.vscode/
+
+# OS files
+Thumbs.db
+.DS_Store
